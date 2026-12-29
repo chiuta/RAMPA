@@ -1,0 +1,50 @@
+{
+ "tagline": "kam sa dostaneš na vozíku",
+ "singular": "Miesto",
+ "fields": {
+  "wheelchair": "Prístup na vozíku",
+  "wheelchair:description": "Podrobnosti",
+  "toilets:wheelchair": "Bezbariérová toaleta",
+  "parking_space": "Vyhradené parkovanie",
+  "opening_hours": "Otváracie hodiny",
+  "phone": "Telefón"
+ },
+ "reports": {
+  "ok": "✅ Prístupné",
+  "blocked": "🚧 Teraz zablokované",
+  "no": "⛔ Neprístupné"
+ },
+ "landing": {
+  "headline": "Dostanem sa dnu na vozíku?",
+  "lead": "Miesta, bezbariérové toalety a vyhradené parkovanie v Rumunsku tak, ako sú označené v OpenStreetMap, plus hlásenia ľudí.",
+  "cards": [
+   [
+    "🚻",
+    "Toalety a parkovanie",
+    "Samostatné filtre pre bezbariérové toalety a vyhradené parkovanie."
+   ],
+   [
+    "🚧",
+    "Dnešné prekážky",
+    "Pokazený výťah alebo zablokovanú rampu nahlás hneď na mieste."
+   ]
+  ],
+  "faq": [
+   [
+    "Sú údaje overené?",
+    "Nie nami. Pochádzajú od prispievateľov OpenStreetMap a od používateľov. Pred dôležitou cestou si ich over telefonicky."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "limited": "obmedzene",
+  "no": "nie",
+  "disabled": "parkovanie pre osoby so zdravotným postihnutím"
+ },
+ "filters": {
+  "yes": "Prístupné",
+  "park": "🅿️ Vyhradené parkovanie",
+  "wc": "🚻 Bezbariérové WC"
+ }
+}

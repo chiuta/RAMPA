@@ -1,0 +1,50 @@
+{
+ "tagline": "quo sella rotatilis ire potest",
+ "singular": "Locus",
+ "fields": {
+  "wheelchair": "Aditus sellae rotatili",
+  "wheelchair:description": "Singula",
+  "toilets:wheelchair": "Latrina accommodata",
+  "parking_space": "Statio reservata",
+  "opening_hours": "Horae",
+  "phone": "Telephonum"
+ },
+ "reports": {
+  "ok": "✅ Pervium",
+  "blocked": "🚧 Nunc obstructum",
+  "no": "⛔ Non pervium"
+ },
+ "landing": {
+  "headline": "Potestne sella mea rotatilis intrare?",
+  "lead": "Loci, latrinae accommodatae et stationes reservatae in Romania, ut in OpenStreetMap notantur, cum nuntiis hominum.",
+  "cards": [
+   [
+    "🚻",
+    "Latrinae et statio",
+    "Cribra propria latrinis accommodatis et stationibus reservatis."
+   ],
+   [
+    "🚧",
+    "Impedimenta hodierna",
+    "Anabathrum fractum aut ascensum obstructum statim nuntia."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne probatum?",
+    "Non a nobis. A collaboratoribus OpenStreetMap et usoribus venit. Ante iter magni momenti telephonice confirma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "limited": "ex parte",
+  "no": "non",
+  "disabled": "statio invalidorum"
+ },
+ "filters": {
+  "yes": "Pervium",
+  "park": "🅿️ Statio reservata",
+  "wc": "🚻 Latrina accommodata"
+ }
+}

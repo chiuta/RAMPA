@@ -1,0 +1,50 @@
+{
+ "tagline": "ku mund të hyjë karroca me rrota",
+ "singular": "Vend",
+ "fields": {
+  "wheelchair": "Qasje me karrocë",
+  "wheelchair:description": "Hollësi",
+  "toilets:wheelchair": "Tualet i përshtatur",
+  "parking_space": "Parkim i rezervuar",
+  "opening_hours": "Orari",
+  "phone": "Telefoni"
+ },
+ "reports": {
+  "ok": "✅ I qasshëm",
+  "blocked": "🚧 I bllokuar tani",
+  "no": "⛔ I paqasshëm"
+ },
+ "landing": {
+  "headline": "A hyn karroca ime me rrota?",
+  "lead": "Vende, tualete të përshtatura dhe parkime të rezervuara në Rumani, siç janë shënuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "🚻",
+    "Tualete dhe parkim",
+    "Filtra më vete për tualete të përshtatura dhe parkim të rezervuar."
+   ],
+   [
+    "🚧",
+    "Pengesat e sotme",
+    "Raporto aty për aty një ashensor të prishur ose një rampë të bllokuar."
+   ]
+  ],
+  "faq": [
+   [
+    "A është e verifikuar?",
+    "Jo nga ne. Vjen nga kontribuesit e OpenStreetMap dhe nga përdoruesit. Për një udhëtim të rëndësishëm, konfirmoje me telefon."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "limited": "e kufizuar",
+  "no": "jo",
+  "disabled": "parkim për persona me aftësi të kufizuara"
+ },
+ "filters": {
+  "yes": "Me qasje",
+  "park": "🅿️ Parkim i rezervuar",
+  "wc": "🚻 Tualet i përshtatur"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tagline": "轮椅能去哪里",
+ "singular": "地点",
+ "fields": {
+  "wheelchair": "轮椅通行",
+  "wheelchair:description": "详情",
+  "toilets:wheelchair": "无障碍厕所",
+  "parking_space": "专用车位",
+  "opening_hours": "开放时间",
+  "phone": "电话"
+ },
+ "reports": {
+  "ok": "✅ 可通行",
+  "blocked": "🚧 暂时受阻",
+  "no": "⛔ 无法通行"
+ },
+ "landing": {
+  "headline": "我的轮椅进得去吗？",
+  "lead": "罗马尼亚的场所、无障碍厕所和专用车位（按 OpenStreetMap 标注），附用户报告。",
+  "cards": [
+   [
+    "🚻",
+    "厕所和停车",
+    "无障碍厕所和专用车位可分别筛选。"
+   ],
+   [
+    "🚧",
+    "今天的障碍",
+    "当场报告电梯故障或坡道被堵。"
+   ]
+  ],
+  "faq": [
+   [
+    "信息经过核实吗？",
+    "我们没有核实。信息来自 OpenStreetMap 贡献者和用户。重要出行请电话确认。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "limited": "部分",
+  "no": "否",
+  "disabled": "残疾人车位"
+ },
+ "filters": {
+  "yes": "可通行",
+  "park": "🅿️ 专用车位",
+  "wc": "🚻 无障碍厕所"
+ }
+}

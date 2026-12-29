@@ -1,0 +1,50 @@
+{
+ "tagline": "dove può entrare una carrozzina",
+ "singular": "Luogo",
+ "fields": {
+  "wheelchair": "Accesso in carrozzina",
+  "wheelchair:description": "Dettagli",
+  "toilets:wheelchair": "Bagno accessibile",
+  "parking_space": "Parcheggio riservato",
+  "opening_hours": "Orari",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Accessibile",
+  "blocked": "🚧 Bloccato ora",
+  "no": "⛔ Non accessibile"
+ },
+ "landing": {
+  "headline": "Si entra in carrozzina?",
+  "lead": "Luoghi, bagni accessibili e parcheggi riservati in Romania, come indicati in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🚻",
+    "Bagni e parcheggi",
+    "Filtri separati per bagni accessibili e parcheggi riservati."
+   ],
+   [
+    "🚧",
+    "Ostacoli di oggi",
+    "Segnala sul posto un ascensore guasto o una rampa bloccata."
+   ]
+  ],
+  "faq": [
+   [
+    "È verificato?",
+    "Non da noi. Viene dai contributori di OpenStreetMap e dagli utenti. Per uno spostamento importante, conferma per telefono."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "limited": "parziale",
+  "no": "no",
+  "disabled": "parcheggio per disabili"
+ },
+ "filters": {
+  "yes": "Accessibile",
+  "park": "🅿️ Posto riservato",
+  "wc": "🚻 Bagno accessibile"
+ }
+}

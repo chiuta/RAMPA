@@ -1,0 +1,50 @@
+{
+ "tagline": "kamo se može invalidskim kolicima",
+ "singular": "Mjesto",
+ "fields": {
+  "wheelchair": "Pristup kolicima",
+  "wheelchair:description": "Pojedinosti",
+  "toilets:wheelchair": "Prilagođeni WC",
+  "parking_space": "Rezervirano parkiranje",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Pristupačno",
+  "blocked": "🚧 Sada blokirano",
+  "no": "⛔ Nepristupačno"
+ },
+ "landing": {
+  "headline": "Mogu li ući s kolicima?",
+  "lead": "Mjesta, prilagođeni WC-i i rezervirana parkirna mjesta u Rumunjskoj, kako su označeni u OpenStreetMap, uz prijave ljudi.",
+  "cards": [
+   [
+    "🚻",
+    "WC i parkiranje",
+    "Zasebni filtri za prilagođene WC-e i rezervirana parkirna mjesta."
+   ],
+   [
+    "🚧",
+    "Današnje prepreke",
+    "Prijavi pokvareno dizalo ili blokiranu rampu na licu mjesta."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li to provjereno?",
+    "Mi to ne provjeravamo. Podaci dolaze od suradnika OpenStreetMapa i korisnika. Prije važnog puta potvrdi telefonom."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "limited": "djelomično",
+  "no": "ne",
+  "disabled": "parking za osobe s invaliditetom"
+ },
+ "filters": {
+  "yes": "Pristupačno",
+  "park": "🅿️ Rezerviran parking",
+  "wc": "🚻 Prilagođeni WC"
+ }
+}

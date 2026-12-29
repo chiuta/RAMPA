@@ -1,0 +1,50 @@
+{
+ "tagline": "kaj śaj ʒal jekh rotenqo skamin",
+ "singular": "Than",
+ "fields": {
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "wheelchair:description": "Detàlie",
+  "toilets:wheelchair": "Toaleta vaś skamin",
+  "parking_space": "Garavdo parkimasqo than",
+  "opening_hours": "Programo",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Aresimasqo",
+  "blocked": "🚧 Phandlo akana",
+  "no": "⛔ Naśti aresel pes"
+ },
+ "landing": {
+  "headline": "Śaj del andre muro rotenqo skamin?",
+  "lead": "Thana, toaletur thaj garavde parkimasqe thana ande Rumùnia, sar si markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "🚻",
+    "Toaletur thaj parkìng",
+    "Ulavde filtrur vaś toaletur skaminesqe thaj garavde parkimasqe thana."
+   ],
+   [
+    "🚧",
+    "Avdivesutne dićhimata",
+    "Phen vortă othe kana o lifto si phaglo vaj i ràmpa phandli."
+   ]
+  ],
+  "faq": [
+   [
+    "Si dikhlo kana si ćaćo?",
+    "Na katar amende. Avel katar e manuśa save lekhaven ande OpenStreetMap thaj save labăren. Vaś jekh importantno drom, puć po telefono."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "limited": "xari",
+  "no": "na",
+  "disabled": "parkìng vaś manuśa dizabilitetença"
+ },
+ "filters": {
+  "yes": "Aresimasqo",
+  "park": "🅿️ Garavdo parkìng",
+  "wc": "🚻 Toaleta vaś skamin"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tagline": "onde uma cadeira de rodas pode ir",
+ "singular": "Local",
+ "fields": {
+  "wheelchair": "Acesso em cadeira de rodas",
+  "wheelchair:description": "Detalhes",
+  "toilets:wheelchair": "Casa de banho adaptada",
+  "parking_space": "Estacionamento reservado",
+  "opening_hours": "Horário",
+  "phone": "Telefone"
+ },
+ "reports": {
+  "ok": "✅ Acessível",
+  "blocked": "🚧 Bloqueado agora",
+  "no": "⛔ Não acessível"
+ },
+ "landing": {
+  "headline": "A minha cadeira de rodas entra?",
+  "lead": "Locais, casas de banho adaptadas e estacionamentos reservados na Roménia, tal como marcados no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "🚻",
+    "Casas de banho e estacionamento",
+    "Filtros separados para casas de banho adaptadas e estacionamento reservado."
+   ],
+   [
+    "🚧",
+    "Obstáculos de hoje",
+    "Reporta na hora um elevador avariado ou uma rampa bloqueada."
+   ]
+  ],
+  "faq": [
+   [
+    "Está verificado?",
+    "Não por nós. Vem de contribuidores do OpenStreetMap e de utilizadores. Para uma deslocação importante, confirma por telefone."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "limited": "limitado",
+  "no": "não",
+  "disabled": "estacionamento para pessoas com deficiência"
+ },
+ "filters": {
+  "yes": "Acessível",
+  "park": "🅿️ Lugar reservado",
+  "wc": "🚻 WC adaptado"
+ }
+}

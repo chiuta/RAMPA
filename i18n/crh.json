@@ -1,0 +1,50 @@
+{
+ "tagline": "tegerekli kürsü qayda kirip ola",
+ "singular": "Yer",
+ "fields": {
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "wheelchair:description": "Tafsilât",
+  "toilets:wheelchair": "Uyğunlaştırılğan ayaqyolu",
+  "parking_space": "Ayrılğan park yeri",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ İrişimli",
+  "blocked": "🚧 Şimdi qapatılğan",
+  "no": "⛔ İrişimli degil"
+ },
+ "landing": {
+  "headline": "Tegerekli kürsümnen kirip olamı?",
+  "lead": "Romaniyada yerler, uyğunlaştırılğan ayaqyolları ve ayrılğan park yerleri, OpenStreetMap'te belgilengeni kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "🚻",
+    "Ayaqyolu ve park yeri",
+    "Uyğunlaştırılğan ayaqyolu ve ayrılğan park yeri içün ayrı süzgüçler."
+   ],
+   [
+    "🚧",
+    "Bugünki mâniyalar",
+    "Bozuq liftni yaki qapatılğan pandusnı yerinde bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Teşkerilgenmi?",
+    "Biz teşkermedik. Malümat OpenStreetMap iştirakçilerinden ve qullanıcılardan kele. Müim yol içün telefonnen tasdıqla."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "limited": "qısmen",
+  "no": "yoq",
+  "disabled": "sakatlar içün park yeri"
+ },
+ "filters": {
+  "yes": "İrişimli",
+  "park": "🅿️ Ayrılğan park yeri",
+  "wc": "🚻 Uyğun ayaqyolu"
+ }
+}

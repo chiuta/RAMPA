@@ -1,0 +1,50 @@
+{
+ "tagline": "dónde puede entrar una silla de ruedas",
+ "singular": "Lugar",
+ "fields": {
+  "wheelchair": "Acceso en silla de ruedas",
+  "wheelchair:description": "Detalles",
+  "toilets:wheelchair": "Aseo adaptado",
+  "parking_space": "Aparcamiento reservado",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Accesible",
+  "blocked": "🚧 Bloqueado ahora",
+  "no": "⛔ No accesible"
+ },
+ "landing": {
+  "headline": "¿Podré entrar con mi silla de ruedas?",
+  "lead": "Lugares, aseos adaptados y aparcamientos reservados de Rumanía, según las etiquetas de OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "🚻",
+    "Aseos y aparcamiento",
+    "Filtros separados para aseos adaptados y plazas reservadas."
+   ],
+   [
+    "🚧",
+    "Obstáculos de hoy",
+    "Informa al momento de un ascensor averiado o una rampa bloqueada."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Está verificado?",
+    "No por nosotros. Viene de colaboradores de OpenStreetMap y de usuarios. Para un viaje importante, confírmalo por teléfono."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "limited": "limitado",
+  "no": "no",
+  "disabled": "aparcamiento para personas con discapacidad"
+ },
+ "filters": {
+  "yes": "Accesible",
+  "park": "🅿️ Plaza reservada",
+  "wc": "🚻 Aseo adaptado"
+ }
+}

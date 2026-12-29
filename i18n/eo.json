@@ -1,0 +1,50 @@
+{
+ "tagline": "kien rulseĝo povas iri",
+ "singular": "Loko",
+ "fields": {
+  "wheelchair": "Rulseĝa aliro",
+  "wheelchair:description": "Detaloj",
+  "toilets:wheelchair": "Alirebla necesejo",
+  "parking_space": "Rezervita parkejo",
+  "opening_hours": "Horaro",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Alirebla",
+  "blocked": "🚧 Nun baris",
+  "no": "⛔ Nealirebla"
+ },
+ "landing": {
+  "headline": "Ĉu mi povas eniri per rulseĝo?",
+  "lead": "Lokoj, alireblaj necesejoj kaj rezervitaj parkejoj en Rumanio, kiel markite en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "🚻",
+    "Necesejoj kaj parkado",
+    "Apartaj filtriloj por alireblaj necesejoj kaj rezervitaj parkejoj."
+   ],
+   [
+    "🚧",
+    "Hodiaŭaj obstakloj",
+    "Raportu surloke rompitan lifton aŭ baritan ramplon."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ĝi estas kontrolita?",
+    "Ne de ni. Ĝi venas de kontribuantoj de OpenStreetMap kaj de uzantoj. Por grava vojaĝo, konfirmu telefone."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "limited": "parte",
+  "no": "ne",
+  "disabled": "parkejo por handikapuloj"
+ },
+ "filters": {
+  "yes": "Alirebla",
+  "park": "🅿️ Rezervita parkejo",
+  "wc": "🚻 Alirebla necesejo"
+ }
+}

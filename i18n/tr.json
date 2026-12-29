@@ -1,0 +1,50 @@
+{
+ "tagline": "tekerlekli sandalyeyle gidilebilen yerler",
+ "singular": "Yer",
+ "fields": {
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "wheelchair:description": "Ayrıntılar",
+  "toilets:wheelchair": "Engelli tuvaleti",
+  "parking_space": "Ayrılmış park yeri",
+  "opening_hours": "Saatler",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Erişilebilir",
+  "blocked": "🚧 Şu an kapalı",
+  "no": "⛔ Erişilemez"
+ },
+ "landing": {
+  "headline": "Tekerlekli sandalyem girebilir mi?",
+  "lead": "Romanya'daki yerler, engelli tuvaletleri ve ayrılmış park yerleri; OpenStreetMap'te etiketlendiği gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🚻",
+    "Tuvalet ve otopark",
+    "Engelli tuvaleti ve ayrılmış park yeri için ayrı filtreler."
+   ],
+   [
+    "🚧",
+    "Bugünkü engeller",
+    "Bozuk asansörü ya da kapanmış rampayı hemen bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Doğrulanmış mı?",
+    "Bizim tarafımızdan değil. OpenStreetMap katkıcılarından ve kullanıcılardan gelir. Önemli bir yolculuk öncesi telefonla teyit et."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "limited": "kısıtlı",
+  "no": "hayır",
+  "disabled": "engelli park yeri"
+ },
+ "filters": {
+  "yes": "Erişilebilir",
+  "park": "🅿️ Ayrılmış park yeri",
+  "wc": "🚻 Engelli tuvaleti"
+ }
+}

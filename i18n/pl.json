@@ -1,0 +1,50 @@
+{
+ "tagline": "gdzie wjedzie wózek",
+ "singular": "Miejsce",
+ "fields": {
+  "wheelchair": "Dostęp dla wózków",
+  "wheelchair:description": "Szczegóły",
+  "toilets:wheelchair": "Dostępna toaleta",
+  "parking_space": "Zarezerwowany parking",
+  "opening_hours": "Godziny",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Dostępne",
+  "blocked": "🚧 Teraz zablokowane",
+  "no": "⛔ Niedostępne"
+ },
+ "landing": {
+  "headline": "Czy wjadę tam wózkiem?",
+  "lead": "Miejsca, dostępne toalety i zarezerwowane parkingi w Rumunii, tak jak oznaczono je w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "🚻",
+    "Toalety i parkingi",
+    "Osobne filtry dla dostępnych toalet i zarezerwowanych miejsc parkingowych."
+   ],
+   [
+    "🚧",
+    "Dzisiejsze przeszkody",
+    "Zgłoś na miejscu zepsutą windę lub zablokowany podjazd."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy to zweryfikowane?",
+    "Nie przez nas. Dane pochodzą od autorów OpenStreetMap i użytkowników. Przed ważną wyprawą potwierdź telefonicznie."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "limited": "częściowo",
+  "no": "nie",
+  "disabled": "parking dla osób z niepełnosprawnościami"
+ },
+ "filters": {
+  "yes": "Dostępne",
+  "park": "🅿️ Parking dla uprawnionych",
+  "wc": "🚻 Dostępna toaleta"
+ }
+}
