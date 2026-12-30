@@ -1,0 +1,50 @@
+{
+ "tagline": "hvor en rullestol kommer fram",
+ "singular": "Sted",
+ "fields": {
+  "wheelchair": "Rullestoltilgang",
+  "wheelchair:description": "Detaljer",
+  "toilets:wheelchair": "Tilgjengelig toalett",
+  "parking_space": "HC-parkering",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tilgjengelig",
+  "blocked": "🚧 Sperret nå",
+  "no": "⛔ Ikke tilgjengelig"
+ },
+ "landing": {
+  "headline": "Kommer rullestolen min inn?",
+  "lead": "Steder, tilgjengelige toaletter og HC-parkering i Romania, slik de er merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "🚻",
+    "Toaletter og parkering",
+    "Egne filtre for tilgjengelige toaletter og HC-parkering."
+   ],
+   [
+    "🚧",
+    "Dagens hindringer",
+    "Meld fra på stedet om en ødelagt heis eller en sperret rampe."
+   ]
+  ],
+  "faq": [
+   [
+    "Er det kontrollert?",
+    "Ikke av oss. Det kommer fra bidragsytere og brukere av OpenStreetMap. Før en viktig tur bør du få det bekreftet på telefon."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "limited": "begrenset",
+  "no": "nei",
+  "disabled": "HC-parkering"
+ },
+ "filters": {
+  "yes": "Tilgjengelig",
+  "park": "🅿️ HC-parkering",
+  "wc": "🚻 Tilgjengelig toalett"
+ }
+}

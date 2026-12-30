@@ -1,0 +1,50 @@
+{
+ "tagline": "kung saan makakapunta ang wheelchair",
+ "singular": "Lugar",
+ "fields": {
+  "wheelchair": "Access sa wheelchair",
+  "wheelchair:description": "Mga detalye",
+  "toilets:wheelchair": "Accessible na palikuran",
+  "parking_space": "Nakalaang paradahan",
+  "opening_hours": "Oras",
+  "phone": "Telepono"
+ },
+ "reports": {
+  "ok": "✅ Accessible",
+  "blocked": "🚧 Nakaharang ngayon",
+  "no": "⛔ Hindi accessible"
+ },
+ "landing": {
+  "headline": "Makakapasok ba ang wheelchair ko?",
+  "lead": "Mga lugar, accessible na palikuran at nakalaang paradahan sa Romania, ayon sa pagkaka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "🚻",
+    "Mga palikuran at paradahan",
+    "Hiwalay na mga filter para sa accessible na palikuran at nakalaang paradahan."
+   ],
+   [
+    "🚧",
+    "Mga sagabal ngayon",
+    "Iulat agad sa mismong lugar ang sirang elevator o nakaharang na rampa."
+   ]
+  ],
+  "faq": [
+   [
+    "Beripikado ba ito?",
+    "Hindi namin. Galing ito sa mga contributor at user ng OpenStreetMap. Para sa mahalagang biyahe, kumpirmahin sa telepono."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "limited": "limitado",
+  "no": "hindi",
+  "disabled": "paradahan para sa may kapansanan"
+ },
+ "filters": {
+  "yes": "Accessible",
+  "park": "🅿️ Nakalaang paradahan",
+  "wc": "🚻 Accessible na palikuran"
+ }
+}
