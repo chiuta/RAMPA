@@ -1,0 +1,50 @@
+{
+ "tagline": "ke mana kerusi roda boleh pergi",
+ "singular": "Tempat",
+ "fields": {
+  "wheelchair": "Akses kerusi roda",
+  "wheelchair:description": "Butiran",
+  "toilets:wheelchair": "Tandas kerusi roda",
+  "parking_space": "Parkir khas",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Boleh diakses",
+  "blocked": "🚧 Terhalang sekarang",
+  "no": "⛔ Tidak boleh diakses"
+ },
+ "landing": {
+  "headline": "Bolehkah kerusi roda saya masuk?",
+  "lead": "Tempat, tandas mesra kerusi roda dan parkir khas di Romania, seperti ditandakan di OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "🚻",
+    "Tandas dan parkir",
+    "Penapis khusus tandas kerusi roda dan parkir khas."
+   ],
+   [
+    "🚧",
+    "Halangan hari ini",
+    "Laporkan lif rosak atau tanjakan terhalang di tempat itu juga."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah ia disahkan?",
+    "Bukan oleh kami. Ia daripada penyumbang OpenStreetMap dan pengguna. Untuk perjalanan penting, telefon untuk pastikan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "limited": "terhad",
+  "no": "tidak",
+  "disabled": "parkir OKU"
+ },
+ "filters": {
+  "yes": "Boleh diakses",
+  "park": "🅿️ Parkir khas",
+  "wc": "🚻 Tandas mesra"
+ }
+}
