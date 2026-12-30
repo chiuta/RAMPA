@@ -1,0 +1,50 @@
+{
+ "tagline": "kiti cha magurudumu kinaweza kwenda wapi",
+ "singular": "Mahali",
+ "fields": {
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "wheelchair:description": "Maelezo",
+  "toilets:wheelchair": "Choo kinachofikika",
+  "parking_space": "Maegesho yaliyotengwa",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu"
+ },
+ "reports": {
+  "ok": "✅ Inafikika",
+  "blocked": "🚧 Njia imezibwa sasa",
+  "no": "⛔ Haifikiki"
+ },
+ "landing": {
+  "headline": "Kiti changu cha magurudumu kitaingia?",
+  "lead": "Mahali, vyoo vinavyofikika na maegesho yaliyotengwa nchini Romania, kama yalivyowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "🚻",
+    "Vyoo na maegesho",
+    "Vichujio tofauti vya vyoo vinavyofikika na maegesho yaliyotengwa."
+   ],
+   [
+    "🚧",
+    "Vizuizi vya leo",
+    "Ripoti lifti iliyoharibika au njia ya mteremko iliyozibwa ukiwa hapo."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, imethibitishwa?",
+    "Si na sisi. Inatoka kwa wachangiaji na watumiaji wa OpenStreetMap. Kwa safari muhimu, thibitisha kwa simu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "limited": "kwa kiasi",
+  "no": "hapana",
+  "disabled": "maegesho ya walemavu"
+ },
+ "filters": {
+  "yes": "Inafikika",
+  "park": "🅿️ Maegesho yaliyotengwa",
+  "wc": "🚻 Choo kinachofikika"
+ }
+}
