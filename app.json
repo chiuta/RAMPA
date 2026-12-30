@@ -7,7 +7,7 @@
   "color": "#00695c",
   "data": "https://chiuta.ro/vatra-date/rampa/",
   "tag": "vatra-rampa",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "fields": {
     "wheelchair": "Acces cu scaun rulant",
     "wheelchair:description": "Detalii",

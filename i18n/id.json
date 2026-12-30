@@ -1,0 +1,50 @@
+{
+ "tagline": "ke mana kursi roda bisa pergi",
+ "singular": "Tempat",
+ "fields": {
+  "wheelchair": "Akses kursi roda",
+  "wheelchair:description": "Detail",
+  "toilets:wheelchair": "Toilet aksesibel",
+  "parking_space": "Parkir khusus",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon"
+ },
+ "reports": {
+  "ok": "✅ Dapat diakses",
+  "blocked": "🚧 Terhalang sekarang",
+  "no": "⛔ Tidak dapat diakses"
+ },
+ "landing": {
+  "headline": "Bisakah kursi roda saya masuk?",
+  "lead": "Tempat, toilet aksesibel, dan parkir khusus di Rumania, sebagaimana ditandai di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "🚻",
+    "Toilet dan parkir",
+    "Filter terpisah untuk toilet aksesibel dan parkir khusus."
+   ],
+   [
+    "🚧",
+    "Hambatan hari ini",
+    "Laporkan lift rusak atau ramp terhalang di tempat."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah sudah diverifikasi?",
+    "Bukan oleh kami. Berasal dari kontributor dan pengguna OpenStreetMap. Untuk perjalanan penting, pastikan lewat telepon."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "limited": "terbatas",
+  "no": "tidak",
+  "disabled": "parkir difabel"
+ },
+ "filters": {
+  "yes": "Dapat diakses",
+  "park": "🅿️ Parkir khusus",
+  "wc": "🚻 Toilet aksesibel"
+ }
+}
