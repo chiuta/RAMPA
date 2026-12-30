@@ -1,0 +1,50 @@
+{
+ "tagline": "kur gali patekti vežimėlis",
+ "singular": "Vieta",
+ "fields": {
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "wheelchair:description": "Išsamiau",
+  "toilets:wheelchair": "Pritaikytas tualetas",
+  "parking_space": "Neįgaliųjų stovėjimo vieta",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas"
+ },
+ "reports": {
+  "ok": "✅ Pritaikyta",
+  "blocked": "🚧 Dabar užtverta",
+  "no": "⛔ Nepritaikyta"
+ },
+ "landing": {
+  "headline": "Ar pateksiu su vežimėliu?",
+  "lead": "Vietos, pritaikyti tualetai ir neįgaliųjų stovėjimo vietos Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "🚻",
+    "Tualetai ir stovėjimas",
+    "Atskiri pritaikytų tualetų ir neįgaliųjų vietų filtrai."
+   ],
+   [
+    "🚧",
+    "Šios dienos kliūtys",
+    "Iškart praneškite apie sugedusį liftą ar užtvertą nuovažą."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar tai patikrinta?",
+    "Mes netikrinome. Duomenys iš OpenStreetMap talkininkų ir naudotojų. Prieš svarbią kelionę pasitikslinkite telefonu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "limited": "ribota",
+  "no": "ne",
+  "disabled": "neįgaliųjų stovėjimas"
+ },
+ "filters": {
+  "yes": "Pritaikyta",
+  "park": "🅿️ Neįgaliųjų vietos",
+  "wc": "🚻 Pritaikytas tualetas"
+ }
+}

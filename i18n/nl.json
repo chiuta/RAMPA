@@ -1,0 +1,50 @@
+{
+ "tagline": "waar een rolstoel kan komen",
+ "singular": "Plek",
+ "fields": {
+  "wheelchair": "Rolstoeltoegang",
+  "wheelchair:description": "Details",
+  "toilets:wheelchair": "Toegankelijk toilet",
+  "parking_space": "Gehandicaptenparkeerplaats",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Toegankelijk",
+  "blocked": "🚧 Nu geblokkeerd",
+  "no": "⛔ Niet toegankelijk"
+ },
+ "landing": {
+  "headline": "Kan mijn rolstoel naar binnen?",
+  "lead": "Plekken, toegankelijke toiletten en gehandicaptenparkeerplaatsen in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "🚻",
+    "Toiletten en parkeren",
+    "Aparte filters voor toegankelijke toiletten en gehandicaptenparkeerplaatsen."
+   ],
+   [
+    "🚧",
+    "Obstakels van vandaag",
+    "Meld ter plaatse een kapotte lift of een geblokkeerde helling."
+   ]
+  ],
+  "faq": [
+   [
+    "Is het gecontroleerd?",
+    "Niet door ons. Het komt van OpenStreetMap-bijdragers en gebruikers. Bel voor een belangrijke rit ter bevestiging."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "limited": "beperkt",
+  "no": "nee",
+  "disabled": "gehandicaptenparkeren"
+ },
+ "filters": {
+  "yes": "Toegankelijk",
+  "park": "🅿️ Gehandicaptenparkeren",
+  "wc": "🚻 Toegankelijk toilet"
+ }
+}

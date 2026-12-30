@@ -1,0 +1,50 @@
+{
+ "tagline": "minne pyörätuolilla pääsee",
+ "singular": "Paikka",
+ "fields": {
+  "wheelchair": "Esteetön pyörätuolilla",
+  "wheelchair:description": "Lisätiedot",
+  "toilets:wheelchair": "Esteetön WC",
+  "parking_space": "Invapaikka",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin"
+ },
+ "reports": {
+  "ok": "✅ Esteetön",
+  "blocked": "🚧 Nyt tukossa",
+  "no": "⛔ Ei esteetön"
+ },
+ "landing": {
+  "headline": "Pääseekö pyörätuolini sisään?",
+  "lead": "Romanian paikat, esteettömät WC:t ja invapaikat OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🚻",
+    "WC:t ja pysäköinti",
+    "Omat suodattimet esteettömille WC:ille ja invapaikoille."
+   ],
+   [
+    "🚧",
+    "Tämän päivän esteet",
+    "Ilmoita heti rikkinäisestä hissistä tai tukitusta luiskasta."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko se tarkistettu?",
+    "Ei meidän toimestamme. Tiedot ovat OpenStreetMapin tekijöiltä ja käyttäjiltä. Varmista tärkeä matka puhelimitse."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "limited": "rajoitettu",
+  "no": "ei",
+  "disabled": "invapysäköinti"
+ },
+ "filters": {
+  "yes": "Esteetön",
+  "park": "🅿️ Invapaikka",
+  "wc": "🚻 Esteetön WC"
+ }
+}

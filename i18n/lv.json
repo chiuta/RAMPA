@@ -1,0 +1,50 @@
+{
+ "tagline": "kur var tikt ar ratiņkrēslu",
+ "singular": "Vieta",
+ "fields": {
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "wheelchair:description": "Sīkāk",
+  "toilets:wheelchair": "Pielāgota tualete",
+  "parking_space": "Invalīdu stāvvieta",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis"
+ },
+ "reports": {
+  "ok": "✅ Pieejams",
+  "blocked": "🚧 Tagad aizšķērsots",
+  "no": "⛔ Nav pieejams"
+ },
+ "landing": {
+  "headline": "Vai tikšu iekšā ar ratiņkrēslu?",
+  "lead": "Vietas, pielāgotas tualetes un invalīdu stāvvietas Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "🚻",
+    "Tualetes un stāvvietas",
+    "Atsevišķi filtri pielāgotām tualetēm un invalīdu stāvvietām."
+   ],
+   [
+    "🚧",
+    "Šodienas šķēršļi",
+    "Uzreiz ziņo par salūzušu liftu vai aizšķērsotu uzbrauktuvi."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai tas ir pārbaudīts?",
+    "Mēs to neesam pārbaudījuši. Dati nāk no OpenStreetMap veidotājiem un lietotājiem. Svarīgam braucienam pārjautā pa tālruni."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "limited": "ierobežota",
+  "no": "nē",
+  "disabled": "invalīdu stāvvieta"
+ },
+ "filters": {
+  "yes": "Pieejams",
+  "park": "🅿️ Invalīdu stāvvieta",
+  "wc": "🚻 Pielāgota tualete"
+ }
+}

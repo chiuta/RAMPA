@@ -1,0 +1,50 @@
+{
+ "tagline": "fejn jista’ jidħol siġġu tar-roti",
+ "singular": "Post",
+ "fields": {
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "wheelchair:description": "Dettalji",
+  "toilets:wheelchair": "Tojlit aċċessibbli",
+  "parking_space": "Parkeġġ riservat",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Aċċessibbli",
+  "blocked": "🚧 Imblukkat bħalissa",
+  "no": "⛔ Mhux aċċessibbli"
+ },
+ "landing": {
+  "headline": "Is-siġġu tar-roti tiegħi jidħol?",
+  "lead": "Postijiet, tojlits aċċessibbli u parkeġġ riservat fir-Rumanija, kif f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "🚻",
+    "Tojlits u parkeġġ",
+    "Filtri separati għal tojlits aċċessibbli u parkeġġ riservat."
+   ],
+   [
+    "🚧",
+    "L-ostakli tal-lum",
+    "Irrapporta minnufih lift miksur jew rampa imblukkata."
+   ]
+  ],
+  "faq": [
+   [
+    "Ġie vverifikat?",
+    "Mhux minna. Jiġi mill-kontributuri ta’ OpenStreetMap u l-utenti. Għal vjaġġ importanti, ikkonferma bit-telefon."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "limited": "limitat",
+  "no": "le",
+  "disabled": "parkeġġ għal persuni b’diżabbiltà"
+ },
+ "filters": {
+  "yes": "Aċċessibbli",
+  "park": "🅿️ Parkeġġ riservat",
+  "wc": "🚻 Tojlit aċċessibbli"
+ }
+}

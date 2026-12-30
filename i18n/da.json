@@ -1,0 +1,50 @@
+{
+ "tagline": "hvor en kørestol kan komme ind",
+ "singular": "Sted",
+ "fields": {
+  "wheelchair": "Kørestolsadgang",
+  "wheelchair:description": "Detaljer",
+  "toilets:wheelchair": "Handicaptoilet",
+  "parking_space": "Handicapparkering",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tilgængeligt",
+  "blocked": "🚧 Blokeret lige nu",
+  "no": "⛔ Ikke tilgængeligt"
+ },
+ "landing": {
+  "headline": "Kan min kørestol komme ind?",
+  "lead": "Steder, handicaptoiletter og handicapparkering i Rumænien, som registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "🚻",
+    "Toiletter og parkering",
+    "Særskilte filtre for handicaptoiletter og handicapparkering."
+   ],
+   [
+    "🚧",
+    "Dagens forhindringer",
+    "Indberet en defekt elevator eller en blokeret rampe på stedet."
+   ]
+  ],
+  "faq": [
+   [
+    "Er det kontrolleret?",
+    "Ikke af os. Det kommer fra bidragydere til OpenStreetMap og brugere. Ring og få det bekræftet ved vigtige ture."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "limited": "begrænset",
+  "no": "nej",
+  "disabled": "handicapparkering"
+ },
+ "filters": {
+  "yes": "Tilgængeligt",
+  "park": "🅿️ Handicapparkering",
+  "wc": "🚻 Handicaptoilet"
+ }
+}

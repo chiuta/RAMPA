@@ -1,0 +1,50 @@
+{
+ "tagline": "dit en rullstol kommer",
+ "singular": "Plats",
+ "fields": {
+  "wheelchair": "Rullstolsanpassat",
+  "wheelchair:description": "Detaljer",
+  "toilets:wheelchair": "Tillgänglig toalett",
+  "parking_space": "Handikapparkering",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tillgängligt",
+  "blocked": "🚧 Blockerat just nu",
+  "no": "⛔ Inte tillgängligt"
+ },
+ "landing": {
+  "headline": "Kommer min rullstol in?",
+  "lead": "Platser, tillgängliga toaletter och handikapparkeringar i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "🚻",
+    "Toaletter och parkering",
+    "Egna filter för tillgängliga toaletter och handikapparkering."
+   ],
+   [
+    "🚧",
+    "Dagens hinder",
+    "Rapportera en trasig hiss eller blockerad ramp direkt på plats."
+   ]
+  ],
+  "faq": [
+   [
+    "Är det kontrollerat?",
+    "Inte av oss. Det kommer från OpenStreetMaps bidragsgivare och användare. Ring och bekräfta inför viktiga resor."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "limited": "begränsat",
+  "no": "nej",
+  "disabled": "handikapparkering"
+ },
+ "filters": {
+  "yes": "Tillgänglig",
+  "park": "🅿️ Handikapparkering",
+  "wc": "🚻 Tillgänglig toalett"
+ }
+}

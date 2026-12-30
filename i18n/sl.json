@@ -1,0 +1,50 @@
+{
+ "tagline": "kamor se da z vozičkom",
+ "singular": "Kraj",
+ "fields": {
+  "wheelchair": "Dostop z vozičkom",
+  "wheelchair:description": "Podrobnosti",
+  "toilets:wheelchair": "Stranišče za invalide",
+  "parking_space": "Parkirno mesto za invalide",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Dostopno",
+  "blocked": "🚧 Zdaj zaprta pot",
+  "no": "⛔ Ni dostopno"
+ },
+ "landing": {
+  "headline": "Lahko vstopim z vozičkom?",
+  "lead": "Kraji, stranišča za invalide in parkirna mesta v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "🚻",
+    "Stranišča in parkiranje",
+    "Ločena filtra za stranišča in parkirna mesta za invalide."
+   ],
+   [
+    "🚧",
+    "Današnje ovire",
+    "Takoj sporočite pokvarjeno dvigalo ali zaprto klančino."
+   ]
+  ],
+  "faq": [
+   [
+    "Je preverjeno?",
+    "Mi ne preverjamo. Podatki so od sodelavcev OpenStreetMap in uporabnikov. Pred pomembno potjo potrdite po telefonu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "limited": "omejeno",
+  "no": "ne",
+  "disabled": "invalidsko parkiranje"
+ },
+ "filters": {
+  "yes": "Dostopno",
+  "park": "🅿️ Invalidska mesta",
+  "wc": "🚻 Stranišče za invalide"
+ }
+}

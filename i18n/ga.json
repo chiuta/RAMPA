@@ -1,0 +1,50 @@
+{
+ "tagline": "áit ar féidir le cathaoir rothaí dul",
+ "singular": "Áit",
+ "fields": {
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "wheelchair:description": "Mionsonraí",
+  "toilets:wheelchair": "Leithreas inrochtana",
+  "parking_space": "Páirceáil in áirithe",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón"
+ },
+ "reports": {
+  "ok": "✅ Inrochtana",
+  "blocked": "🚧 Bactha anois",
+  "no": "⛔ Gan rochtain"
+ },
+ "landing": {
+  "headline": "An féidir le mo chathaoir rothaí dul isteach?",
+  "lead": "Áiteanna, leithris inrochtana agus páirceáil in áirithe sa Rómáin, mar atá in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🚻",
+    "Leithris agus páirceáil",
+    "Scagairí ar leith do leithris inrochtana agus páirceáil in áirithe."
+   ],
+   [
+    "🚧",
+    "Constaicí an lae inniu",
+    "Tuairiscigh ardaitheoir briste nó rampa bactha ar an toirt."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil sé fíoraithe?",
+    "Ní againne. Tagann sé ó rannpháirtithe OpenStreetMap agus ó úsáideoirí. Le haghaidh turas tábhachtach, deimhnigh ar an bhfón."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "limited": "teoranta",
+  "no": "níl",
+  "disabled": "páirceáil do dhaoine faoi mhíchumas"
+ },
+ "filters": {
+  "yes": "Inrochtana",
+  "park": "🅿️ Páirceáil in áirithe",
+  "wc": "🚻 Leithreas inrochtana"
+ }
+}

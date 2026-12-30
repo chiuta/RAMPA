@@ -1,0 +1,50 @@
+{
+ "tagline": "kuhu ratastool pääseb",
+ "singular": "Koht",
+ "fields": {
+  "wheelchair": "Ratastooliga ligipääs",
+  "wheelchair:description": "Üksikasjad",
+  "toilets:wheelchair": "Invatualett",
+  "parking_space": "Invaparkimine",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Ligipääsetav",
+  "blocked": "🚧 Praegu tõkestatud",
+  "no": "⛔ Pole ligipääsetav"
+ },
+ "landing": {
+  "headline": "Kas pääsen ratastooliga sisse?",
+  "lead": "Rumeenia kohad, invatualetid ja invaparkimiskohad OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "🚻",
+    "Tualetid ja parkimine",
+    "Eraldi filtrid invatualettidele ja invaparkimisele."
+   ],
+   [
+    "🚧",
+    "Tänased takistused",
+    "Teata kohe katkisest liftist või suletud kaldteest."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas see on kontrollitud?",
+    "Meie poolt mitte. Andmed tulevad OpenStreetMapi kaastöötajatelt ja kasutajatelt. Tähtsa sõidu eel kinnita telefonitsi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "limited": "piiratud",
+  "no": "ei",
+  "disabled": "invaparkimine"
+ },
+ "filters": {
+  "yes": "Ligipääsetav",
+  "park": "🅿️ Invaparkimine",
+  "wc": "🚻 Invatualett"
+ }
+}
