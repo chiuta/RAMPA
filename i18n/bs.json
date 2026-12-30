@@ -1,0 +1,50 @@
+{
+ "tagline": "kuda se može invalidskim kolicima",
+ "singular": "Mjesto",
+ "fields": {
+  "wheelchair": "Pristup za invalidska kolica",
+  "wheelchair:description": "Detalji",
+  "toilets:wheelchair": "Pristupačan toalet",
+  "parking_space": "Rezervisan parking",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Pristupačno",
+  "blocked": "🚧 Trenutno blokirano",
+  "no": "⛔ Nije pristupačno"
+ },
+ "landing": {
+  "headline": "Mogu li ući invalidskim kolicima?",
+  "lead": "Mjesta, pristupačni toaleti i rezervisani parking u Rumuniji, kako su označeni u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "🚻",
+    "Toaleti i parking",
+    "Zasebni filteri za pristupačne toalete i rezervisani parking."
+   ],
+   [
+    "🚧",
+    "Današnje prepreke",
+    "Na licu mjesta prijavite pokvaren lift ili blokiranu rampu."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je provjereno?",
+    "Ne s naše strane. Dolazi od saradnika i korisnika OpenStreetMap. Za važan put potvrdite telefonom."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "limited": "ograničeno",
+  "no": "ne",
+  "disabled": "parking za osobe s invaliditetom"
+ },
+ "filters": {
+  "yes": "Pristupačno",
+  "park": "🅿️ Rezervisan parking",
+  "wc": "🚻 Pristupačan toalet"
+ }
+}

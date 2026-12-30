@@ -1,0 +1,50 @@
+{
+ "tagline": "ble gall cadair olwyn fynd",
+ "singular": "Lle",
+ "fields": {
+  "wheelchair": "Mynediad i gadair olwyn",
+  "wheelchair:description": "Manylion",
+  "toilets:wheelchair": "Toiled hygyrch",
+  "parking_space": "Parcio neilltuedig",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn"
+ },
+ "reports": {
+  "ok": "✅ Hygyrch",
+  "blocked": "🚧 Wedi'i rwystro nawr",
+  "no": "⛔ Anhygyrch"
+ },
+ "landing": {
+  "headline": "All fy nghadair olwyn fynd i mewn?",
+  "lead": "Lleoedd, toiledau hygyrch a mannau parcio neilltuedig yn Rwmania, fel y'u tagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "🚻",
+    "Toiledau a pharcio",
+    "Hidlyddion ar wahân ar gyfer toiledau hygyrch a pharcio neilltuedig."
+   ],
+   [
+    "🚧",
+    "Rhwystrau heddiw",
+    "Rhowch wybod yn y fan a'r lle am lifft wedi torri neu ramp wedi'i rwystro."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy wedi'i wirio?",
+    "Nid gennym ni. Daw gan gyfranwyr a defnyddwyr OpenStreetMap. Ar gyfer taith bwysig, cadarnhewch dros y ffôn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "limited": "cyfyngedig",
+  "no": "na",
+  "disabled": "parcio i bobl anabl"
+ },
+ "filters": {
+  "yes": "Hygyrch",
+  "park": "🅿️ Parcio neilltuedig",
+  "wc": "🚻 Toiled hygyrch"
+ }
+}

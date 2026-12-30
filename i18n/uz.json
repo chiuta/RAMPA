@@ -1,0 +1,50 @@
+{
+ "tagline": "nogironlar aravachasi qayerga kira oladi",
+ "singular": "Joy",
+ "fields": {
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "wheelchair:description": "Tafsilotlar",
+  "toilets:wheelchair": "Moslashtirilgan hojatxona",
+  "parking_space": "Ajratilgan avtoturargoh",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Kirsa boʻladi",
+  "blocked": "🚧 Hozir toʻsilgan",
+  "no": "⛔ Kirib boʻlmaydi"
+ },
+ "landing": {
+  "headline": "Aravacham kira oladimi?",
+  "lead": "Ruminiyadagi joylar, moslashtirilgan hojatxonalar va ajratilgan avtoturargohlar, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlar xabarlari.",
+  "cards": [
+   [
+    "🚻",
+    "Hojatxona va avtoturargoh",
+    "Moslashtirilgan hojatxonalar va ajratilgan avtoturargohlar uchun alohida filtrlar."
+   ],
+   [
+    "🚧",
+    "Bugungi toʻsiqlar",
+    "Buzilgan lift yoki toʻsilgan pandus haqida joyida xabar bering."
+   ]
+  ],
+  "faq": [
+   [
+    "Tekshirilganmi?",
+    "Biz tomondan emas. Maʼlumot OpenStreetMap hissadorlari va foydalanuvchilaridan keladi. Muhim safar uchun telefon orqali tasdiqlating."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "limited": "cheklangan",
+  "no": "yoʻq",
+  "disabled": "nogironlar avtoturargohi"
+ },
+ "filters": {
+  "yes": "Qulay kirish",
+  "park": "🅿️ Ajratilgan avtoturargoh",
+  "wc": "🚻 Moslashtirilgan hojatxona"
+ }
+}

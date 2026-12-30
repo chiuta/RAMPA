@@ -1,0 +1,50 @@
+{
+ "tagline": "meesha uu gaari karo kursiga curyaanku",
+ "singular": "Goob",
+ "fields": {
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "wheelchair:description": "Faahfaahin",
+  "toilets:wheelchair": "Musqul curyaanku geli karo",
+  "parking_space": "Baarkin u gaar ah",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Waa la geli karaa",
+  "blocked": "🚧 Hadda wuu xiran yahay",
+  "no": "⛔ Lama geli karo"
+ },
+ "landing": {
+  "headline": "Kursigayga curyaanku ma geli karaa?",
+  "lead": "Goobaha, musqulaha curyaanku geli karo iyo baarkinka gaarka ah ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🚻",
+    "Musqulo iyo baarkin",
+    "Shaandhooyin gooni ah oo musqulaha curyaanku geli karo iyo baarkinka gaarka ah."
+   ],
+   [
+    "🚧",
+    "Caqabadaha maanta",
+    "Goobta ka soo sheeg wiish jaban ama jid-tiirsan xiran."
+   ]
+  ],
+  "faq": [
+   [
+    "Ma la xaqiijiyay?",
+    "Annaga ma xaqiijin. Waxay ka timaaddaa ka-qaybgalayaasha OpenStreetMap iyo isticmaalayaasha. Safar muhiim ah, telefoon ku xaqiiji."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "limited": "xaddidan",
+  "no": "maya",
+  "disabled": "baarkinka dadka naafada ah"
+ },
+ "filters": {
+  "yes": "Waa la geli karaa",
+  "park": "🅿️ Baarkin u gaar ah",
+  "wc": "🚻 Musqul curyaanku geli karo"
+ }
+}

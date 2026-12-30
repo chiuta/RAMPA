@@ -1,0 +1,50 @@
+{
+ "tagline": "inda keken guragu zai iya zuwa",
+ "singular": "Wuri",
+ "fields": {
+  "wheelchair": "Shigar keken guragu",
+  "wheelchair:description": "Cikakken bayani",
+  "toilets:wheelchair": "Ban ɗaki da keken guragu zai iya shiga",
+  "parking_space": "Wurin ajiye mota da aka keɓe",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya"
+ },
+ "reports": {
+  "ok": "✅ Ana iya shiga",
+  "blocked": "🚧 An toshe yanzu",
+  "no": "⛔ Ba a iya shiga"
+ },
+ "landing": {
+  "headline": "Keken guraguna zai iya shiga?",
+  "lead": "Wurare, ban ɗakuna masu isa ga keken guragu da wuraren ajiye mota da aka keɓe a Romania, kamar yadda aka yi musu alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "🚻",
+    "Ban ɗakuna da wurin ajiye mota",
+    "Matata daban-daban don ban ɗakuna masu isa ga keken guragu da wuraren ajiye mota da aka keɓe."
+   ],
+   [
+    "🚧",
+    "Cikas na yau",
+    "Ba da rahoton lif da ya lalace ko hanyar gangare da aka toshe nan take."
+   ]
+  ],
+  "faq": [
+   [
+    "An tabbatar da shi?",
+    "Ba mu muka tabbatar ba. Daga masu ba da gudummawa na OpenStreetMap da masu amfani yake. Ga tafiya mai muhimmanci, tabbatar ta waya."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "limited": "mai iyaka",
+  "no": "a'a",
+  "disabled": "wurin ajiye motar naƙasassu"
+ },
+ "filters": {
+  "yes": "Ana iya shiga",
+  "park": "🅿️ Wurin ajiye mota da aka keɓe",
+  "wc": "🚻 Ban ɗaki mai isa ga keken guragu"
+ }
+}

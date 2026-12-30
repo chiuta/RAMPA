@@ -1,0 +1,50 @@
+{
+ "tagline": "əlil arabasının gedə biləcəyi yerlər",
+ "singular": "Yer",
+ "fields": {
+  "wheelchair": "Əlil arabası ilə giriş",
+  "wheelchair:description": "Təfərrüatlar",
+  "toilets:wheelchair": "Əlillər üçün əlçatan tualet",
+  "parking_space": "Ayrılmış parkinq yeri",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Əlçatandır",
+  "blocked": "🚧 Hazırda yol bağlanıb",
+  "no": "⛔ Əlçatan deyil"
+ },
+ "landing": {
+  "headline": "Əlil arabam içəri keçə bilərmi?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi yerlər, əlçatan tualetlər və ayrılmış parkinq yerləri, üstəgəl insanların bildirişləri.",
+  "cards": [
+   [
+    "🚻",
+    "Tualetlər və parkinq",
+    "Əlçatan tualetlər və ayrılmış parkinq yerləri üçün ayrıca filtrlər."
+   ],
+   [
+    "🚧",
+    "Bugünkü maneələr",
+    "Xarab lifti və ya bağlanmış pandusu yerindəcə bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Yoxlanılıbmı?",
+    "Bizim tərəfimizdən yox. Məlumat OpenStreetMap töhfəçilərindən və istifadəçilərdən gəlir. Vacib səfər üçün telefonla təsdiqləyin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "limited": "məhdud",
+  "no": "xeyr",
+  "disabled": "əlillər üçün parkinq"
+ },
+ "filters": {
+  "yes": "Əlçatan",
+  "park": "🅿️ Ayrılmış parkinq yeri",
+  "wc": "🚻 Əlçatan tualet"
+ }
+}

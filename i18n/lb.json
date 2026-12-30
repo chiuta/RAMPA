@@ -1,0 +1,50 @@
+{
+ "tagline": "wou e Rollstull hikomme kann",
+ "singular": "Plaz",
+ "fields": {
+  "wheelchair": "Zougang mam Rollstull",
+  "wheelchair:description": "Detailer",
+  "toilets:wheelchair": "Behënnertegerecht Toilette",
+  "parking_space": "Reservéiert Parkplaz",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Zougänglech",
+  "blocked": "🚧 Elo blockéiert",
+  "no": "⛔ Net zougänglech"
+ },
+ "landing": {
+  "headline": "Kënnt mäi Rollstull eran?",
+  "lead": "Plazen, behënnertegerecht Toiletten a reservéiert Parkplazen a Rumänien, wéi an OpenStreetMap agedroen, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🚻",
+    "Toiletten a Parkplazen",
+    "Getrennt Filtere fir behënnertegerecht Toiletten a reservéiert Parkplazen."
+   ],
+   [
+    "🚧",
+    "Hindernisser vun haut",
+    "Mellt op der Plaz e futtise Lift oder eng blockéiert Ramp."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass et iwwerpréift?",
+    "Net vun eis. Et kënnt vun de Contributeuren a Benotzer vun OpenStreetMap. Fir eng wichteg Rees frot telefonesch no."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "limited": "limitéiert",
+  "no": "nee",
+  "disabled": "Behënnerteparkplaz"
+ },
+ "filters": {
+  "yes": "Zougänglech",
+  "park": "🅿️ Reservéiert Parkplaz",
+  "wc": "🚻 Behënnertegerecht Toilette"
+ }
+}

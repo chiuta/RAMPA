@@ -1,0 +1,50 @@
+{
+ "tagline": "nora joan daitekeen gurpil-aulkiarekin",
+ "singular": "Lekua",
+ "fields": {
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "wheelchair:description": "Xehetasunak",
+  "toilets:wheelchair": "Komun irisgarria",
+  "parking_space": "Aparkaleku erreserbatua",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa"
+ },
+ "reports": {
+  "ok": "✅ Irisgarria",
+  "blocked": "🚧 Orain oztopatuta",
+  "no": "⛔ Ez da irisgarria"
+ },
+ "landing": {
+  "headline": "Sar daiteke nire gurpil-aulkia?",
+  "lead": "Errumaniako lekuak, komun irisgarriak eta aparkaleku erreserbatuak, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "🚻",
+    "Komunak eta aparkalekuak",
+    "Komun irisgarrietarako eta aparkaleku erreserbatuetarako iragazki bereiziak."
+   ],
+   [
+    "🚧",
+    "Gaurko oztopoak",
+    "Jakinarazi bertan hautsitako igogailu bat edo oztopatutako arrapala bat."
+   ]
+  ],
+  "faq": [
+   [
+    "Egiaztatuta dago?",
+    "Guk ez dugu egiaztatu. OpenStreetMap-en laguntzaileengandik eta erabiltzaileengandik dator. Irteera garrantzitsu baterako, berretsi telefonoz."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "limited": "mugatua",
+  "no": "ez",
+  "disabled": "ezinduentzako aparkalekua"
+ },
+ "filters": {
+  "yes": "Irisgarria",
+  "park": "🅿️ Aparkaleku erreserbatua",
+  "wc": "🚻 Komun irisgarria"
+ }
+}

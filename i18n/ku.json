@@ -1,0 +1,50 @@
+{
+ "tagline": "kursiya bi teker dikare biçe ku",
+ "singular": "Cih",
+ "fields": {
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "wheelchair:description": "Hûrgulî",
+  "toilets:wheelchair": "Destşoya gihîştbar",
+  "parking_space": "Parkkirina veqetandî",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Gihîştbar",
+  "blocked": "🚧 Niha asteng e",
+  "no": "⛔ Nayê gihîştin"
+ },
+ "landing": {
+  "headline": "Kursiya min a bi teker dikare têkeve?",
+  "lead": "Cih, destşoyên gihîştbar û parkkirina veqetandî li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🚻",
+    "Destşo û park",
+    "Parzûnên cuda ji bo destşoyên gihîştbar û parkkirina veqetandî."
+   ],
+   [
+    "🚧",
+    "Astengiyên îro",
+    "Asansoreke şikestî an rampeke astengkirî li cih ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Hatiye piştrastkirin?",
+    "Ji aliyê me ve na. Ew ji beşdar û bikarhênerên OpenStreetMap tê. Ji bo rêwîtiyeke girîng, bi telefonê piştrast bike."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "limited": "sînordar",
+  "no": "na",
+  "disabled": "parka astengdaran"
+ },
+ "filters": {
+  "yes": "Gihîştbar",
+  "park": "🅿️ Parkkirina veqetandî",
+  "wc": "🚻 Destşoya gihîştbar"
+ }
+}

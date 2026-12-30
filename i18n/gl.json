@@ -1,0 +1,50 @@
+{
+ "tagline": "onde pode ir unha cadeira de rodas",
+ "singular": "Lugar",
+ "fields": {
+  "wheelchair": "Acceso en cadeira de rodas",
+  "wheelchair:description": "Detalles",
+  "toilets:wheelchair": "Aseo accesible",
+  "parking_space": "Aparcadoiro reservado",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Accesible",
+  "blocked": "🚧 Bloqueado agora",
+  "no": "⛔ Non accesible"
+ },
+ "landing": {
+  "headline": "Pode entrar a miña cadeira de rodas?",
+  "lead": "Lugares, aseos accesibles e prazas de aparcadoiro reservadas en Romanía, segundo están etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "🚻",
+    "Aseos e aparcadoiro",
+    "Filtros separados para aseos accesibles e prazas reservadas."
+   ],
+   [
+    "🚧",
+    "Obstáculos de hoxe",
+    "Comunica no momento un ascensor avariado ou unha rampla bloqueada."
+   ]
+  ],
+  "faq": [
+   [
+    "Está verificado?",
+    "Por nós non. Vén de colaboradores e usuarios de OpenStreetMap. Para unha viaxe importante, confírmao por teléfono."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "limited": "limitado",
+  "no": "non",
+  "disabled": "aparcadoiro para persoas con discapacidade"
+ },
+ "filters": {
+  "yes": "Accesible",
+  "park": "🅿️ Aparcadoiro reservado",
+  "wc": "🚻 Aseo accesible"
+ }
+}

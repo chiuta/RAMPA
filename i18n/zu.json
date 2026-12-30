@@ -1,0 +1,50 @@
+{
+ "tagline": "lapho isihlalo sabakhubazekile singaya khona",
+ "singular": "Indawo",
+ "fields": {
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "wheelchair:description": "Imininingwane",
+  "toilets:wheelchair": "Indlu yangasese efinyelelekayo",
+  "parking_space": "Ukupaka okubekelwe abakhubazekile",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo"
+ },
+ "reports": {
+  "ok": "✅ Iyafinyeleleka",
+  "blocked": "🚧 Kuvinjiwe manje",
+  "no": "⛔ Ayifinyeleleki"
+ },
+ "landing": {
+  "headline": "Ingabe isihlalo sami sabakhubazekile singangena?",
+  "lead": "Izindawo, izindlu zangasese ezifinyelelekayo nokupaka okubekelwe abakhubazekile eRomania, njengoba kumakiwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "🚻",
+    "Izindlu zangasese nokupaka",
+    "Izihlungi ezihlukile zezindlu zangasese ezifinyelelekayo nokupaka okubekelwe abakhubazekile."
+   ],
+   [
+    "🚧",
+    "Izithiyo zanamuhla",
+    "Bika ilifti eliphukile noma irempu evinjiwe khona lapho."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe kuqinisekisiwe?",
+    "Hhayi yithi. Kuvela kubanikeli nabasebenzisi be-OpenStreetMap. Ngohambo olubalulekile, qinisekisa ngocingo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "limited": "kulinganiselwe",
+  "no": "cha",
+  "disabled": "ukupaka kwabakhubazekile"
+ },
+ "filters": {
+  "yes": "Iyafinyeleleka",
+  "park": "🅿️ Ukupaka okubekelwe abakhubazekile",
+  "wc": "🚻 Indlu yangasese efinyelelekayo"
+ }
+}

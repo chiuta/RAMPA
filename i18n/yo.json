@@ -1,0 +1,50 @@
+{
+ "tagline": "ibi tí kẹ̀kẹ́ arọ lè dé",
+ "singular": "Ibi",
+ "fields": {
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "wheelchair:description": "Àlàyé",
+  "toilets:wheelchair": "Ilé ìgbọ̀nsẹ̀ fún aláàbọ̀-ara",
+  "parking_space": "Ibi ìdúró ọkọ̀ tí a yà sọ́tọ̀",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù"
+ },
+ "reports": {
+  "ok": "✅ Ó ṣeé dé",
+  "blocked": "🚧 A dí i báyìí",
+  "no": "⛔ Kò ṣeé dé"
+ },
+ "landing": {
+  "headline": "Ṣé kẹ̀kẹ́ arọ mi lè wọlé?",
+  "lead": "Àwọn ibi, ilé ìgbọ̀nsẹ̀ fún aláàbọ̀-ara àti ibi ìdúró ọkọ̀ tí a yà sọ́tọ̀ ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🚻",
+    "Ilé ìgbọ̀nsẹ̀ àti ibi ìdúró ọkọ̀",
+    "Àwọn asẹ́ ọ̀tọ̀ fún ilé ìgbọ̀nsẹ̀ aláàbọ̀-ara àti ibi ìdúró ọkọ̀ tí a yà sọ́tọ̀."
+   ],
+   [
+    "🚧",
+    "Àwọn ìdíwọ́ òní",
+    "Jábọ̀ ẹ̀rọ àgbégòkè tó bàjẹ́ tàbí ọ̀nà àtẹ́gùn pẹrẹsẹ tí a dí lójú ẹsẹ̀."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé a ti fìdí rẹ̀ múlẹ̀?",
+    "Kì í ṣe àwa. Ó wá láti ọ̀dọ̀ àwọn olùkópa OpenStreetMap àti àwọn olùmúlò. Fún ìrìn-àjò pàtàkì, fìdí rẹ̀ múlẹ̀ lórí fóònù."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "limited": "ó ní ààlà",
+  "no": "rárá",
+  "disabled": "ibi ìdúró ọkọ̀ aláàbọ̀-ara"
+ },
+ "filters": {
+  "yes": "Ó ṣeé dé",
+  "park": "🅿️ Ibi ìdúró tí a yà sọ́tọ̀",
+  "wc": "🚻 Ilé ìgbọ̀nsẹ̀ aláàbọ̀-ara"
+ }
+}

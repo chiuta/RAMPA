@@ -1,0 +1,50 @@
+{
+ "tagline": "hvert hjólastóll kemst",
+ "singular": "Staður",
+ "fields": {
+  "wheelchair": "Hjólastólaaðgengi",
+  "wheelchair:description": "Nánar",
+  "toilets:wheelchair": "Aðgengilegt salerni",
+  "parking_space": "Sérmerkt stæði",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími"
+ },
+ "reports": {
+  "ok": "✅ Aðgengilegt",
+  "blocked": "🚧 Hindrun núna",
+  "no": "⛔ Ekki aðgengilegt"
+ },
+ "landing": {
+  "headline": "Kemst hjólastóllinn minn inn?",
+  "lead": "Staðir, aðgengileg salerni og sérmerkt bílastæði í Rúmeníu, eins og þau eru merkt í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "🚻",
+    "Salerni og bílastæði",
+    "Aðskildar síur fyrir aðgengileg salerni og sérmerkt stæði."
+   ],
+   [
+    "🚧",
+    "Hindranir dagsins",
+    "Tilkynntu bilaða lyftu eða lokaðan ramp á staðnum."
+   ]
+  ],
+  "faq": [
+   [
+    "Er þetta sannreynt?",
+    "Ekki af okkur. Upplýsingarnar koma frá þátttakendum og notendum OpenStreetMap. Fyrir mikilvæga ferð skaltu fá staðfestingu í síma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "limited": "takmarkað",
+  "no": "nei",
+  "disabled": "bílastæði fyrir hreyfihamlaða"
+ },
+ "filters": {
+  "yes": "Aðgengilegt",
+  "park": "🅿️ Sérmerkt stæði",
+  "wc": "🚻 Aðgengilegt salerni"
+ }
+}
