@@ -1,0 +1,50 @@
+{
+ "tagline": "xe lăn đi được đến đâu",
+ "singular": "Địa điểm",
+ "fields": {
+  "wheelchair": "Lối cho xe lăn",
+  "wheelchair:description": "Chi tiết",
+  "toilets:wheelchair": "Nhà vệ sinh cho xe lăn",
+  "parking_space": "Chỗ đỗ dành riêng",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại"
+ },
+ "reports": {
+  "ok": "✅ Tiếp cận được",
+  "blocked": "🚧 Đang bị chắn",
+  "no": "⛔ Không tiếp cận được"
+ },
+ "landing": {
+  "headline": "Xe lăn của tôi vào được không?",
+  "lead": "Địa điểm, nhà vệ sinh cho xe lăn và chỗ đỗ dành riêng ở Romania, theo gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "🚻",
+    "Nhà vệ sinh và chỗ đỗ",
+    "Bộ lọc riêng cho nhà vệ sinh xe lăn và chỗ đỗ dành riêng."
+   ],
+   [
+    "🚧",
+    "Trở ngại hôm nay",
+    "Báo thang máy hỏng hoặc dốc bị chắn ngay tại chỗ."
+   ]
+  ],
+  "faq": [
+   [
+    "Đã được kiểm chứng chưa?",
+    "Chúng tôi không kiểm chứng. Thông tin đến từ cộng tác viên OpenStreetMap và người dùng. Chuyến đi quan trọng thì hãy gọi xác nhận."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "limited": "hạn chế",
+  "no": "không",
+  "disabled": "chỗ đỗ cho người khuyết tật"
+ },
+ "filters": {
+  "yes": "Tiếp cận được",
+  "park": "🅿️ Chỗ đỗ dành riêng",
+  "wc": "🚻 Vệ sinh cho xe lăn"
+ }
+}
