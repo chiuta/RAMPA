@@ -1,0 +1,50 @@
+{
+ "tagline": "on es pot anar amb cadira de rodes",
+ "singular": "Lloc",
+ "fields": {
+  "wheelchair": "Accés amb cadira de rodes",
+  "wheelchair:description": "Detalls",
+  "toilets:wheelchair": "Lavabo adaptat",
+  "parking_space": "Aparcament reservat",
+  "opening_hours": "Horari",
+  "phone": "Telèfon"
+ },
+ "reports": {
+  "ok": "✅ Accessible",
+  "blocked": "🚧 Bloquejat ara",
+  "no": "⛔ No accessible"
+ },
+ "landing": {
+  "headline": "Hi puc entrar amb la cadira?",
+  "lead": "Llocs, lavabos adaptats i places reservades de Romania, tal com estan marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "🚻",
+    "Lavabos i aparcament",
+    "Filtres propis per a lavabos adaptats i places reservades."
+   ],
+   [
+    "🚧",
+    "Obstacles d'avui",
+    "Informeu al moment d'un ascensor avariat o una rampa bloquejada."
+   ]
+  ],
+  "faq": [
+   [
+    "Està verificat?",
+    "No per nosaltres. Ve de col·laboradors d'OpenStreetMap i d'usuaris. Per a un viatge important, truqueu per confirmar."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "limited": "limitat",
+  "no": "no",
+  "disabled": "aparcament per a persones amb discapacitat"
+ },
+ "filters": {
+  "yes": "Accessible",
+  "park": "🅿️ Plaça reservada",
+  "wc": "🚻 Lavabo adaptat"
+ }
+}
